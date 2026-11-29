@@ -1,0 +1,224 @@
+[
+  {
+    "format_version": 1,
+    "map_id": "b485b236222644f38319481e3b3a5a55",
+    "title": "Untitled map",
+    "created_at": "2026-11-29T15:06:54",
+    "updated_at": "2026-11-29T15:47:48",
+    "root": {
+      "node_id": "13153da467d94194acac6a2d753adf6c",
+      "title": "Python",
+      "children": [
+        {
+          "node_id": "d9962a243d3b4e778af8f6dfa5dfb834",
+          "title": "Error Handling",
+          "children": [
+            {
+              "node_id": "9f1a70910bd4494ebe11b0a3a4a481c8",
+              "title": "CustomExceptions",
+              "children": []
+            },
+            {
+              "node_id": "3525a3debc1543bd8baaa73be0f36ab8",
+              "title": "Notes",
+              "children": []
+            },
+            {
+              "node_id": "38db47720e3e49ff8e622e559bb87f80",
+              "title": "Multiple",
+              "children": []
+            },
+            {
+              "node_id": "e186a181f0214c6ea261f29f5f34149c",
+              "title": "Supress",
+              "children": []
+            },
+            {
+              "node_id": "9df714ecccd2477e9867228e46c0f885",
+              "title": "Result pattern",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "fef74ab26d9e4d2987ca6a16d8657064",
+          "title": "dataclass",
+          "children": []
+        },
+        {
+          "node_id": "a5c7d22954d94d6caced09f653de7539",
+          "title": "Next",
+          "children": [
+            {
+              "node_id": "4fa90e9f503b45f39fc51a397a22cc09",
+              "title": "Async",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "map": {
+      "layout": "RIGHT",
+      "zoom": 1.0
+    },
+    "nodes": {
+      "13153da467d94194acac6a2d753adf6c": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 36.5,
+          "y": 179.4
+        },
+        "collapsed": false
+      },
+      "d9962a243d3b4e778af8f6dfa5dfb834": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 193.5,
+          "y": 127.4
+        },
+        "collapsed": false
+      },
+      "9f1a70910bd4494ebe11b0a3a4a481c8": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 390.0,
+          "y": 18.0
+        },
+        "collapsed": false
+      },
+      "3525a3debc1543bd8baaa73be0f36ab8": {
+        "shape": "ELLIPSE",
+        "color": "GREEN",
+        "position": {
+          "x": 390.0,
+          "y": 75.4
+        },
+        "collapsed": false
+      },
+      "38db47720e3e49ff8e622e559bb87f80": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 390.0,
+          "y": 132.8
+        },
+        "collapsed": false
+      },
+      "e186a181f0214c6ea261f29f5f34149c": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 390.0,
+          "y": 184.8
+        },
+        "collapsed": false
+      },
+      "9df714ecccd2477e9867228e46c0f885": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 390.0,
+          "y": 236.8
+        },
+        "collapsed": false
+      },
+      "fef74ab26d9e4d2987ca6a16d8657064": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 193.5,
+          "y": 288.8
+        },
+        "collapsed": false
+      },
+      "a5c7d22954d94d6caced09f653de7539": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 193.5,
+          "y": 340.8
+        },
+        "collapsed": false
+      },
+      "4fa90e9f503b45f39fc51a397a22cc09": {
+        "shape": "RECTANGLE",
+        "color": "BLUE",
+        "position": {
+          "x": 390.0,
+          "y": 340.8
+        },
+        "collapsed": false
+      }
+    }
+  },
+  {
+    "notes": {
+      "9f1a70910bd4494ebe11b0a3a4a481c8": {
+        "blocks": [
+          {
+            "block_type": "PARAGRAPH",
+            "spans": [
+              {
+                "text": "Base class Exception",
+                "bold": false,
+                "highlighted": false
+              }
+            ]
+          },
+          {
+            "block_type": "PARAGRAPH",
+            "spans": []
+          }
+        ]
+      },
+      "3525a3debc1543bd8baaa73be0f36ab8": {
+        "blocks": [
+          {
+            "block_type": "PARAGRAPH",
+            "spans": [
+              {
+                "text": "3.11 onwards",
+                "bold": false,
+                "highlighted": false
+              }
+            ]
+          }
+        ]
+      },
+      "38db47720e3e49ff8e622e559bb87f80": {
+        "blocks": [
+          {
+            "block_type": "PARAGRAPH",
+            "spans": [
+              {
+                "text": "3.11 onwards, several tasks fail",
+                "bold": false,
+                "highlighted": false
+              }
+            ]
+          }
+        ]
+      },
+      "fef74ab26d9e4d2987ca6a16d8657064": {
+        "blocks": [
+          {
+            "block_type": "PARAGRAPH",
+            "spans": [
+              {
+                "text": "python 3.7 onwards",
+                "bold": false,
+                "highlighted": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]
